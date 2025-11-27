@@ -4,7 +4,10 @@ export default function SessionWrapper({
     children
 }) {
   return (
-    <SessionProvider>
+    <SessionProvider 
+      // refetchOnWindowFocus={true}
+      // refetchWhenOffline={false}
+    >
       {children}
     </SessionProvider>
   )

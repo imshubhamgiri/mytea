@@ -4,7 +4,6 @@ import connectDb from '@/db/connectdb';
 const { Schema , model } = mongoose;
 
 const UserSchema = new Schema({
-    name: { type: String},
     email: { type: String,required:true, unique: true },
     username: { type: String, required: true, unique: true },
     profilepic: { type: String},
